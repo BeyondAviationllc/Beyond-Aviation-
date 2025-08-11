@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beyond Aviation - Drone Training & Workforce Development</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background: #0a3d62;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+        nav {
+            background: #079992;
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1504196606672-aef5c9cefc92') no-repeat center center/cover;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 20px auto 0;
+        }
+        .section {
+            margin: 40px 0;
+        }
+        .section h3 {
+            color: #0a3d62;
+            margin-bottom: 15px;
+        }
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        form input, form textarea, form button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        form button {
+            background: #079992;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        form button:hover {
+            background: #0a3d62;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #0a3d62;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Beyond Aviation</h1>
+        <p>Drone Training & Workforce Development</p>
+    </header>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Take Flight Into Your Future</h2>
+        <p>FAA Part 107 Prep, Hands-On Drone Training, and Real-World Career Pathways.</p>
+    </section>
+
+    <div class="container">
+        <section id="about" class="section">
+            <h3>About Beyond Aviation</h3>
+            <p>Beyond Aviation is dedicated to training the next generation of drone pilots. Our programs go beyond just FAA Part 107 preparation—we provide hands-on skills, industry compliance knowledge, and direct connections to job opportunities. Whether you're looking to start a career, launch a business, or add drones to your existing skill set, we have the tools and training you need.</p>
+        </section>
+
+        <section id="contact" class="section">
+            <h3>Contact Us</h3>
+            <form>
+                <input type="text" placeholder="Your Name" required />
+                <input type="email" placeholder="Your Email" required />
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Beyond Aviation. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
